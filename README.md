@@ -1,0 +1,1 @@
+Ikon is an online studio that brings fashion brands and designers together on a single platform, allowing you to digitally try on products using your personalized virtual avatar or a photo of yourself.
