@@ -5,7 +5,6 @@ const {
   getUserById,
   updateUserStatus,
   deleteUser,
-  getAdminStats,
 } = require("../controllers/userController");
 const { protect, authorize } = require("../middleware/auth");
 

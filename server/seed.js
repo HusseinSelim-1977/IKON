@@ -1,5 +1,4 @@
 const mongoose = require("mongoose");
-const bcrypt = require("bcryptjs");
 const dotenv = require("dotenv");
 
 dotenv.config();
@@ -17,13 +16,10 @@ const seedAdmin = async () => {
       process.exit(0);
     }
 
-    const salt = await bcrypt.genSalt(10);
-    const hashedPassword = await bcrypt.hash("admin123", salt);
-
     const admin = await User.create({
       name: "Admin",
       email: "admin@giunexus.com",
-      password: hashedPassword,
+      password: "admin123",
       role: "admin",
       status: "approved",
     });
